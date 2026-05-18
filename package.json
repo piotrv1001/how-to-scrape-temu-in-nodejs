@@ -1,0 +1,22 @@
+{
+  "name": "how-to-scrape-temu-in-nodejs",
+  "version": "1.0.0",
+  "description": "Example showing how to scrape Temu product listings in Node.js using an Apify actor.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "temu",
+    "scraper",
+    "apify",
+    "nodejs",
+    "web-scraping"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "apify-client": "^2.9.3",
+    "dotenv": "^16.4.5"
+  }
+}
